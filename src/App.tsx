@@ -1,5 +1,5 @@
 import React from 'react';
-import 'bulma/css/bulma.css';
+import './index.css';
 import './App.scss';
 
 export const goodsFromServer = [
@@ -17,35 +17,30 @@ export const goodsFromServer = [
 
 export const App: React.FC = () => {
   return (
-    <div className="section content">
-      <div className="buttons">
-        <button type="button" className="button is-info is-light">
+    <section className="p-8">
+      <div className="flex flex-wrap gap-2 mb-6">
+        <button type="button" className="btn btn-info btn-outline">
           Sort alphabetically
         </button>
-
-        <button type="button" className="button is-success is-light">
+        <button type="button" className="btn btn-success btn-outline">
           Sort by length
         </button>
-
-        <button type="button" className="button is-warning is-light">
+        <button type="button" className="btn btn-warning btn-outline">
           Reverse
         </button>
-
-        <button type="button" className="button is-danger is-light">
+        <button type="button" className="btn btn-error btn-outline">
           Reset
         </button>
       </div>
 
-      <ul>
-        <ul>
-          <li data-cy="Good">Dumplings</li>
-          <li data-cy="Good">Carrot</li>
-          <li data-cy="Good">Eggs</li>
-          <li data-cy="Good">Ice cream</li>
-          <li data-cy="Good">Apple</li>
-          <li data-cy="Good">...</li>
-        </ul>
+      <ul className="list-disc list-inside space-y-1">
+        <li data-cy="Good">Dumplings</li>
+        <li data-cy="Good">Carrot</li>
+        <li data-cy="Good">Eggs</li>
+        <li data-cy="Good">Ice cream</li>
+        <li data-cy="Good">Apple</li>
+        <li data-cy="Good">...</li>
       </ul>
-    </div>
+    </section>
   );
 };

@@ -12,7 +12,7 @@ const page = {
   }
 };
 
-const NOT_ACTIVE_CLASS = 'is-light';
+const NOT_ACTIVE_CLASS = 'btn-outline';
 
 let failed = false;
 
